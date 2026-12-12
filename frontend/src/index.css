@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #675788;
+  --color-light-on-primary: #FDF7FF;
+  --color-light-primary-container: #D9C5FF;
+  --color-light-on-primary-container: #4D3D6D;
+  --color-light-secondary: #635B71;
+  --color-light-on-secondary: #FDF7FF;
+  --color-light-secondary-container: #E9DEF8;
+  --color-light-on-secondary-container: #564E63;
+  --color-light-tertiary: #7D516E;
+  --color-light-tertiary-container: #FBC4E6;
+  --color-light-error: #A8364B;
+  --color-light-error-container: #F97386;
+  --color-light-surface: #FEF7FF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F9F0FF;
+  --color-light-surface-container: #F5EAFF;
+  --color-light-surface-container-high: #F0E3FF;
+  --color-light-surface-container-highest: #EBDCFF;
+  --color-light-on-surface: #392B51;
+  --color-light-on-surface-variant: #675881;
+  --color-light-outline: #83739E;
+  --color-light-outline-variant: #BCAAD8;
+  --color-light-price-min: #006D30;
+  --color-light-price-min-container: #95F8A7;
+  --color-light-on-price-min-container: #00210A;
+  --color-light-price-mid: #904D00;
+  --color-light-price-mid-container: #FFDCC3;
+  --color-light-on-price-mid-container: #2F1500;
+  --color-light-price-max: #BF0715;
+  --color-light-price-max-container: #FFDAD6;
+  --color-light-on-price-max-container: #410002;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #FEF7FF;
+    color: #392B51;
+  }
+
+  .font-headline,
+  .font-display {
+    font-family: 'Dancing Script', Georgia, cursive;
+    font-weight: 700;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+}
+
+button:hover .material-symbols-outlined,
+a:hover .material-symbols-outlined,
+[role="button"]:hover .material-symbols-outlined {
+  transform: scale(1.16) rotate(-6deg);
+}
+
+@keyframes claudeFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-rise {
+  animation: claudeFadeRise 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.rail-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #D9C5FF transparent;
+}
+.rail-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.rail-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.rail-scroll::-webkit-scrollbar-thumb {
+  background-color: #D9C5FF;
+  border-radius: 9999px;
+}
